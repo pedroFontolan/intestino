@@ -1,5 +1,5 @@
 // Cache offline simples: rede primeiro, cache como reserva.
-const CACHE = 'intestino-v1';
+const CACHE = 'intestino-v2';
 const ARQUIVOS = ['./', 'index.html', 'manifest.json', 'icon.svg'];
 
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARQUIVOS))));
