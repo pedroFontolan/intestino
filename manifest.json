@@ -1,0 +1,11 @@
+{
+  "name": "Intestino",
+  "short_name": "Intestino",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#faf7f4",
+  "theme_color": "#5b4636",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
